@@ -1,0 +1,46 @@
+
+@use 'padrao' as *;
+
+
+html body{
+    background-color: rgb(2, 74, 77);
+    font-family: Verdana, Arial, sans-serif;;
+     @include flex;
+}
+
+
+#principal-container{
+    background-color: aliceblue;
+    margin: 10%;
+    padding: 1.5em;
+    border-radius: 10px;
+    
+    #info-container{
+        @include flex;
+        gap: 5em;
+
+        h2, p{
+            padding: 5px;
+        }
+
+    }
+
+
+    #calcular-imc{
+        @include flex;
+
+        h2{
+            padding: 10px;
+        }
+
+        .caixas{
+            padding: 3px 5px;
+        }
+
+    }
+
+   #resultado{
+        @include flex;
+        padding: 10px;
+   }
+}
