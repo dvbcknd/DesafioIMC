@@ -16,10 +16,13 @@ function calcularIMC() {
             return;
         }
 
+        //Calculo do IMC peso * altura ^2
         const imc = peso / (altura ** 2);
 
+        //Só pra verificar, valores, não faz diferença no código
         console.log(peso, altura, imc);
 
+        //Cria o HTML e imprime ele na div, com o id resultado.
         resultado.innerHTML = `<p>O seu IMC é ${imc.toFixed(2)}</p>`;
     }
 
